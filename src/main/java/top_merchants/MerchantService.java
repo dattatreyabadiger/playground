@@ -1,7 +1,6 @@
 package top_merchants;
 
 import top_merchants.model.Transaction;
-import top_merchants.repository.InMemoryMerchantRepository;
 import top_merchants.repository.MerchantRepository;
 
 import java.util.List;
